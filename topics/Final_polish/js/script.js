@@ -103,6 +103,13 @@ function draw() {
 
     }
 
+    let d = dist(friend.x, friend.y, mouseX, mouseY);
+
+    if (d < friend.size / 2) {
+        drawText();
+        noLoop();
+
+    }
 }
 
 function mousePressed() {
