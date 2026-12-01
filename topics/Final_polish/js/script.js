@@ -7,31 +7,37 @@
 
 "use strict";
 
-//starting parameters for a friend
-let friend = {
-    x: 200,
-    y: 50,
-    size: 30
 
-}
 
 // create the array
 let friends = [];
 
-let fontName = "Arial";
+let fontName = "Arial"; // Font for the text
+
+let friendSpeed = 1; // Speed at which friends move towards the mouse
+
+let scoreValue = 0; //establish a score variable
+
+localStorage.setItem("p5HighScore", highScore);
 
 /**
  * Create the canvas
  */
 function setup() {
     // Create the canvas
-    createCanvas(400, 400);
+    createCanvas(800, 600);
     textFont(fontName);
     textAlign(CENTER, CENTER);
-    textSize(14);
-    if (friend.x == mouseX && friend.y == mouseY) {
-        drawText();
-    }
+    textSize(14)
+    let highScore = Number(localStorage.getItem("p5HighScore")) || 0;
+
+
+}
+
+function drawScore() {
+    fill(0);
+    text("Score: " + scoreValue, 40, 20); // Display the score at the top left corner
+
 }
 
 //make a function that creates a new friend
@@ -40,7 +46,7 @@ function makeFriend() {
         // Position and dimensions
         x: random(0, width),
         y: random(0, height),
-        size: friend.size,
+        size: 30,
         fill: "#000000",
         velocity: {
             x: 0,
@@ -69,19 +75,18 @@ function moveFriend(friend) {
 
     //if the friend is on the left side of the mouse, move towards it having its x value increase by 1
     if (friend.x < mouseX) {
-        friend.velocity.x = 1
+        friend.velocity.x = friendSpeed
 
         //if the friend is on the right side of the mouse, move towards it having its x value decrease by 1
     } else if (friend.x > mouseX) {
-        friend.velocity.x = -1
+        friend.velocity.x = -friendSpeed
     }
 
     //if the mouses y value is higher than the friend, have the friend follow it with its y value increasing
     if (friend.y < mouseY) {
-        friend.velocity.y = 1
-        //if the mouses y value is lower than the friend, have the friend follow it with its y value decreasing
+        friend.velocity.y = friendSpeed        //if the mouses y value is lower than the friend, have the friend follow it with its y value decreasing
     } else if (friend.y > mouseY) {
-        friend.velocity.y = -1
+        friend.velocity.y = -friendSpeed
 
 
 
@@ -94,26 +99,31 @@ function drawText() {
     text("you died", width / 2, height / 2);
 }
 
+
 function draw() {
-    background(225);
+
+    cursor('assets/images/smol-fish.png');
+    background(173, 216, 230);
+    drawScore();
 
     for (let friend of friends) {
         moveFriend(friend);
         drawFriend(friend);
 
-    }
 
-    let d = dist(friend.x, friend.y, mouseX, mouseY);
-
-    if (d < friend.size / 2) {
-        drawText();
-        noLoop();
-
+        let d = dist(friend.x, friend.y, mouseX, mouseY);
+        if (d < friend.size / 2) {
+            drawText();
+            noLoop();
+        }
     }
 }
+
 
 function mousePressed() {
     const newFriend = makeFriend();
     friends.push(newFriend);
+    friendSpeed += 0.2;
+    scoreValue += 50;
 }
 
