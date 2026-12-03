@@ -94,7 +94,7 @@ function moveFriend(friend) {
 }
 
 
-function drawText() {
+function drawText() { //Function to draw the end game text
     fill(0);
     text("you died", width / 2, height / 2);
 }
@@ -102,7 +102,7 @@ function drawText() {
 
 function draw() {
 
-    cursor('assets/images/smol-fish.png');
+    cursor('assets/images/smol-fish.png'); //make the cursor a fish
     background(173, 216, 230);
     drawScore();
 
@@ -111,7 +111,7 @@ function draw() {
         drawFriend(friend);
 
 
-        let d = dist(friend.x, friend.y, mouseX, mouseY);
+        let d = dist(friend.x, friend.y, mouseX, mouseY); //function for determining if overlap between the cursor and the friends is occurring
         if (d < friend.size / 2) {
             drawText();
             noLoop();
