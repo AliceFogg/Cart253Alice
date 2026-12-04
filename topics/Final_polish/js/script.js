@@ -18,7 +18,13 @@ let friendSpeed = 1; // Speed at which friends move towards the mouse
 
 let scoreValue = 0; //establish a score variable
 
-localStorage.setItem("p5HighScore", highScore);
+let highScore = Number(localStorage.getItem("p5HighScore")) || 0;
+
+let meowSound;
+
+function preload() {
+    meowSound = loadSound("assets/sounds/cat_meow.mp3"); // Load the meow sound effect
+}
 
 /**
  * Create the canvas
@@ -29,9 +35,6 @@ function setup() {
     textFont(fontName);
     textAlign(CENTER, CENTER);
     textSize(14)
-    let highScore = Number(localStorage.getItem("p5HighScore")) || 0;
-
-
 }
 
 function drawScore() {
@@ -96,7 +99,8 @@ function moveFriend(friend) {
 
 function drawText() { //Function to draw the end game text
     fill(0);
-    text("you died", width / 2, height / 2);
+    text("you got eaten :(", width / 2, height / 2);
+    fontsize(45);
 }
 
 
@@ -113,17 +117,20 @@ function draw() {
 
         let d = dist(friend.x, friend.y, mouseX, mouseY); //function for determining if overlap between the cursor and the friends is occurring
         if (d < friend.size / 2) {
-            drawText();
+            drawText(); //if it is, draw the end game text
             noLoop();
+            cursor('assets/images/dead_fish.png'); //make the cursor fish have a bite taken out
         }
     }
 }
 
 
-function mousePressed() {
+function mousePressed() { //Make a new friend when the mouse is pressed, increase the speed of the friends and increase the score
     const newFriend = makeFriend();
     friends.push(newFriend);
-    friendSpeed += 0.2;
-    scoreValue += 50;
+    friendSpeed += 0.2; //increase the speed by 0.2 each time a friend is made
+    scoreValue += 50; //add 50 to the score each time a friend is made 
+    meowSound.play();
+
 }
 
