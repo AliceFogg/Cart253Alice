@@ -18,9 +18,20 @@ let friendSpeed = 1; // Speed at which friends move towards the mouse
 
 let scoreValue = 0; //establish a score variable
 
-let highScore = Number(localStorage.getItem("p5HighScore")) || 0;
+localStorage.setItem('CatGame-high-score', 'highScore');
+
+
+let highScore = (localStorage.getItem('CatGame-high-score')) || 0;
+
 
 let meowSound;
+
+let chompSound;
+
+function preload() {
+    chompSoundSound = loadSound("assets/sounds/chomp.mp3"); // Load the chomp sound effect
+}
+
 
 function preload() {
     meowSound = loadSound("assets/sounds/cat_meow.mp3"); // Load the meow sound effect
@@ -68,6 +79,7 @@ function drawFriend(friend) {
     fill(255);
     circle(friend.x - 7, friend.y - 5, 5);
     circle(friend.x + 7, friend.y - 5, 5);
+    triangle(friend.x, friend.y - 30, friend.x - 80, friend.y - 120, friend.x - 60, friend.y - 20);
 
 }
 
@@ -117,9 +129,11 @@ function draw() {
 
         let d = dist(friend.x, friend.y, mouseX, mouseY); //function for determining if overlap between the cursor and the friends is occurring
         if (d < friend.size / 2) {
+            cursor('assets/images/dead_fish.png'); //make the cursor fish have a bite taken out
+            chompSound.play();
             drawText(); //if it is, draw the end game text
             noLoop();
-            cursor('assets/images/dead_fish.png'); //make the cursor fish have a bite taken out
+
         }
     }
 }
@@ -130,7 +144,7 @@ function mousePressed() { //Make a new friend when the mouse is pressed, increas
     friends.push(newFriend);
     friendSpeed += 0.2; //increase the speed by 0.2 each time a friend is made
     scoreValue += 50; //add 50 to the score each time a friend is made 
-    meowSound.play();
+    meowSound.play(); //meow!
 
 }
 
