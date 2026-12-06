@@ -16,13 +16,13 @@ let friendSpeed = 1; // Speed at which friends move towards the mouse
 
 let scoreValue = 0; // establish a score variable
 
-let highScore = Number(localStorage.getItem('CatGame-high-score')) || 0;
+//let highScore = number(localStorage.getItem('CatGame-high-score')) || 0;
 
 let meowSound;
 
 let chompSound;
 
-// only one preload() is allowed, so both sounds load here
+// preload the sounds
 function preload() {
     chompSound = loadSound("assets/sounds/chomp.mp3"); // Load the chomp sound effect
     meowSound = loadSound("assets/sounds/cat_meow.mp3"); // Load the meow sound effect
@@ -43,6 +43,12 @@ function drawScore() {
     fill(0);
     textSize(14);
     text("Score: " + scoreValue, 40, 20); // Display the score at the top left corner
+}
+
+function drawCheater() {
+    fill(0);
+    textSize(14);
+    text("Cheater >:((", 400, 300);
 }
 
 //make a function that creates a new friend
@@ -124,6 +130,10 @@ function draw() {
     background(173, 216, 230);
     drawScore();
 
+    if ((mouseX < 0 || mouseX > width || mouseY < 0 || mouseY > height)) {
+        drawCheater()
+    }
+
     for (let friend of friends) {
         moveFriend(friend);
         drawFriend(friend);
@@ -153,3 +163,4 @@ function mousePressed() { //Make a new friend when the mouse is pressed, increas
     scoreValue += 50; //add 50 to the score each time a friend is made
     meowSound.play(); //meow!
 }
+
