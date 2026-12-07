@@ -1,10 +1,3 @@
-/**
- * Friends!!
- * Alice Fogg
- * 
- * dont let them get too close!
- */
-
 "use strict";
 
 // create the array
@@ -141,16 +134,12 @@ function draw() {
         let d = dist(friend.x, friend.y, mouseX, mouseY); //check if the cursor and the friend overlap
         if (d < friend.size / 2) {
             cursor('assets/images/dead_fish.png'); //make the cursor fish have a bite taken out
-            chompSound.play();
-
-            // save the high score
-            if (scoreValue > highScore) {
-                highScore = scoreValue;
-                localStorage.setItem('CatGame-high-score', highScore);
-            }
-
-            drawText(); //if it is, draw the end game text
+            drawText(); //draw the end game text first, so it shows even if the sound fails
             noLoop();
+            // only play the chomp if the sound actually loaded, so a missing file can't crash the game
+            if (chompSound && chompSound.isLoaded()) {
+                chompSound.play();
+            }
             break;
         }
     }
@@ -161,6 +150,8 @@ function mousePressed() { //Make a new friend when the mouse is pressed, increas
     friends.push(newFriend);
     friendSpeed += 0.2; //increase the speed by 0.2 each time a friend is made
     scoreValue += 50; //add 50 to the score each time a friend is made
-    meowSound.play(); //meow!
+    // only meow if the sound actually loaded
+    if (meowSound && meowSound.isLoaded()) {
+        meowSound.play(); //meow!
+    }
 }
-
