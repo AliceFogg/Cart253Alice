@@ -32,3 +32,23 @@ I am really grateful for this week, because functions have cleaned up my code a 
 Arrays was a difficult one for me. I think the concept of the array made more sense to me in my first two prototypes (the snowfall and the 'friend'), because in both of those I was creating a recognizable "new" thing with each mouse press. However with my worm prototype working off of Pippins "a trail" code, it was harder for me to understand exactly what the array was doing. The hardest part this week was just starting, which is why I found that working off of an already existing code was super helpful, even if the codes I was working from were very dissimilar from what I was trying to make. 
 
 On a sepreate note, learning how to place the eyes on my friend relative to the postition of the circle was really helpful, and will prove helpful to me in the future. 
+
+## Fianl Project
+
+Final journal: 
+
+ 
+
+Alice Fogg 
+
+Pippin Barr 
+
+CART253 – Section B 
+
+ 
+
+I found the last push for the final project to be especially challenging. There were many aspects that I felt like I had to add in order to make the project 'enough' for a final project. With these, I feel like the idea in my head seemed much simpler than when I set out to actually write it down. For example, I wanted to add a function that checks whether two cats in an array are overlapping. I thought because the base of my cats was a circle, this would be fairly simple. However, it was much more complicated than I initially suspected and took me a lot of help to make something that worked. The next problem I encountered was what to do after I had a working overlap checker. My idea was to push them apart somehow. What I failed to realize at the time is there are countless ways of moving two circles apart, and I didn't actually know what I planned to do. Because of this, and the fact that I didn't fully understand my overlap checker, I decided to abandon the idea, which was disappointing. I find It very hard to learn online in general, and because the last few weeks of this project were mostly worked on from home, I wasn't able to do everything I wanted to do. Throughout the semester, my most productive days in terms of learning and working were during studio time in class, so I think in the future I will try to be on campus as much as possible to receive in person help. 
+
+With that being said, there are still aspects of my final project that I am proud of. I came into the semester with absolutely zero programming experience, and was able to make a functioning game. It's obviously rudimentary in its styling, but I was still able to add small amounts of my own design to it (like making the cats out of ellipses and triangles instead of just an image) and my little fish cursor with a bite taken out (which I actually think really adds to it).  These things are small victories for me, like realizing to make my custom cursor the right dimensions I could make a canvas 32 x 32 pixels in photoshop, shrink it down that way, and turn it into a PNG.  
+
+I did not want to include anything in my final project that I didn't understand or couldn't easily recreate, but it means that what I do have, I am comfortable with. There are so many small things that I needed to learn that aren't obvious, but I now know after working on my final. One that comes to mind is that there can only be one functionPreload(), and you put everything that needs to be preloaded together. I didn't know this at first, and so I had two, with one sound mp3 each. This had such an easy solution, but I spent a large amount of time staring at my code trying to work out why my sounds wouldn't play. Its little things like this that can add up, but I'm confident will cease to be as much of a problem as I get more experience.  
