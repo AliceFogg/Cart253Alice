@@ -1,23 +1,23 @@
 # TITLE OF PROJECT
 
-AUTHOR NAME
+Alice Fogg
 
-[View this project online](URL_FOR_THE_RUNNING_PROJECT)
+[View this project online](https://alicefogg.github.io/Cart253Alice/topics/Final_polish/)
 
 ## Description
 
-This description should help the reader understand what the program is, anything they should know to be able to experience it (controls, special features, etc.), and what the desired user experience is. For example:
+A small mouse clicking game where the goal is to get as many points as possible. Each time you press the mouse, a cat is formed, that will follow your cursor (a fish). Your goal is to not get eaten. For each cat generated, speed is increased. 
+
 
 ## Attribution
 
-This bit should attribute any code, assets or other elements used taken from other sources. For example:
 
 > - This project uses [p5.js](https://p5js.org).
-> - The clown image is a capture of the clown from the Apple emoji character set.
-> - The barking sound effect is "single dog bark 1" by crazymonke9 from freesound.org: https://freesound.org/people/crazymonke9/sounds/418107/
+> - The fish png over the cursor is a free png from "Flaticon" 
+> - The Chomp sound is from audiobible.com (public use)
+> - The cat sound is from Pixabay.com (public use)
 
 ## License
 
-This bit could include the license you want to apply to your work. For example:
 
 > This project is licensed under a Creative Commons Attribution ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)) license with the exception of libraries and other components with their own licenses.

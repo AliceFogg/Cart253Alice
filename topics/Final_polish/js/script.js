@@ -110,13 +110,21 @@ function moveFriend(friend) {
     } else if (friend.y > mouseY) {
         friend.velocity.y = -friendSpeed;
     }
+
+
+
+
 }
+
+
 
 function drawText() { //Function to draw the end game text
     fill(0);
     textSize(25); // set the size before drawing the text
     text("you got eaten :(", width / 2, height / 2);
 }
+
+
 
 function draw() {
     cursor('assets/images/smol-fish.png'); //make the cursor a fish
@@ -140,10 +148,11 @@ function draw() {
             if (chompSound && chompSound.isLoaded()) {
                 chompSound.play();
             }
-            break;
         }
+
     }
 }
+
 
 function mousePressed() { //Make a new friend when the mouse is pressed, increase the speed of the friends and increase the score
     const newFriend = makeFriend();
