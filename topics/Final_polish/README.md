@@ -6,7 +6,7 @@ Alice Fogg
 
 ## Description
 
-A small mouse clicking game where the goal is to get as many points as possible. Each time you press the mouse, a cat is formed, that will follow your cursor (a fish). Your goal is to not get eaten. For each cat generated, speed is increased. 
+A small mouse clicking game where the goal is to get as many points as possible. Each time you press the mouse, a cat is formed, that will follow your cursor (a fish). Your goal is to not get eaten. For each cat generated, speed is increased!  
 
 
 ## Attribution
