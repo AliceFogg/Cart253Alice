@@ -154,3 +154,13 @@ This website serves as a place to compile work created for CART253, Including a 
 [link to code](https://github.com/AliceFogg/Cart253Alice/tree/main/topics/Prototype_Arrays_worm)
 
 [link to running prototype](https://alicefogg.github.io/Cart253Alice/topics/Prototype_Arrays_worm)
+
+### Final project: Cat game!
+[Reflective Journal](./journal) 
+
+![screenshot of running cat game prototype](./topics/Final_polish/assets/images/Screenshot)
+
+[link to code](https://github.com/AliceFogg/Cart253Alice/tree/main/topics/Final_polish/)
+
+[link to running prototype](https://alicefogg.github.io/Cart253Alice/topics/Final_polish/)
+
