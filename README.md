@@ -158,7 +158,7 @@ This website serves as a place to compile work created for CART253, Including a 
 ### Final project: Cat game!
 [Reflective Journal](./journal) 
 
-![screenshot of running cat game prototype](./topics/Final_polish/assets/images/Screenshot)
+![screenshot of running cat game prototype](./topics/Final_polish/assets/images/Screenshot/)
 
 [link to code](https://github.com/AliceFogg/Cart253Alice/tree/main/topics/Final_polish/)
 
