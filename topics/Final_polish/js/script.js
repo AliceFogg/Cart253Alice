@@ -1,3 +1,11 @@
+//Cat Game!
+
+//Alice Fogg
+
+//Click to generate a cat! each time you do, your score goes up by 50 and the speed increases. If they catch you you get eaten :(( 
+
+
+
 "use strict";
 
 // create the array
