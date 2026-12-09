@@ -68,7 +68,7 @@ This website serves as a place to compile work created for CART253, Including a 
 
 [link to code](https://github.com/AliceFogg/Cart253Alice/tree/main/topics/Conditionals-Kickthecan/)
 
-[link to running prototype](https://alicefogg.github.io/Cart253Alice/topics/Conditionals-Kickthecan/)
+[link to running prototype](https://alicefogg.github.io/Cart253Alice/topics/Conditionals-Kickthecan/template-p5-project/)
 
 
 ### Conditionals prototype: Bubble blower 2 
